@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./tailwind.config.js" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>tailwind</title>
+</head>
+<body>
+    <header class="header container mx-auto pt-[45px]">
+        <div class="con">
+            <nav class="heder_nav flex justify-between">
+                <img class="heder_nav_img w-[135px] h-[38px]" src="./img/Group 21.png" alt="">
+                <ul class="heder_nav_ul flex items-center gap-[40px]">
+                    <li class="heder_nav_ul_li text-[#36536B] font-[500]">Pricing</li>
+                    <li class="heder_nav_ul_li text-[#36536B] font-[500]">About</li>
+                    <li class="heder_nav_ul_li text-[#36536B] font-[500]">Contact</li>
+                    <li class="heder_nav_li"><button class="heder_nav_li_btn w-[173px] h-[48px] bg-[#ba4270] rounded-[24px] text-[#fff] font-[500]">
+                        Schedule a Demo 
+                    </button></li>
+                </ul>
+                
+            </nav>
+        </div>
+    </header>
+    <main class="main container mx-auto">
+        <div class="con">
+            <section class="sec1">
+            <div class="main_con pt-[58px] flex justify-between pt-[0]">
+                <h2 class="main_con_h2 w-[546px] text-[var(--color)] pt-[94px] font-[500] text-[62px]">Start building with our APIs for absolutely free.</h2>
+                <img class="main_img w-[463px] h-[700px] " src="./img/Group 2.png" alt="">
+            </div>
+            </section>
+            <section class="sec2 flex justify-between pt-[177px]">
+                <img class="sec2_img w-[445px] h-[284px] rounded-[8px]" src="./img/image.png" alt="">
+                <div class="sec2_con_otadiv w-[445px] h-[164px] flex flex-col items-start gap-[24px]">
+                    <h2 class="sec2_con_otadiv_h2 text-[var(--color)] font-[500] text-[48px] pt-[60px]">Easy to implement</h2>
+                    <p class="sec2_con_otadiv_p w-[445px] text-[var(--color)] font-[500] text-[15px]">Our API comes with just a few lines of code. You’ll be up and running in no time. We built our documentation page to integrate payments functionality with ease.</p>
+                </div>
+            </section>
+            <section class="sec3">
+                <div class="con">
+                    <div class="sec3_con_divota flex justify-between items-center pt-[180px] gap-[274px]">
+                        <div class="sec3_con_divota_divbolari flex flex-col items-center gap-[32px] justify-center">
+                            <img class="sec3_con_divota_divbolari_img w-[106px] h-[106px]" src="./img/Group 17.svg" alt="">
+                            <h2 class="sec3_con_divota_divbolari_h2 text-[var(--color)] font-[500] text-[18px]">Personal Finances</h2>
+                        </div>
+                        <div class="sec3_con_divota_divbolari flex flex-col items-center gap-[32px] justify-center">
+                            <img class="sec3_con_divota_divbolari_img w-[106px] h-[106px]" src="./img/Group 18.svg" alt="">
+                            <h2 class="sec3_con_divota_divbolari_h2 text-[var(--color)] font-[500] text-[18px]">Banking & Coverage</h2>
+                        </div>
+                        <div class="sec3_con_divota_divbolari flex flex-col items-center gap-[32px] justify-center">
+                            <img class="sec3_con_divota_divbolari_img w-[106px] h-[106px]" src="./img/Group 19.svg" alt="">
+                            <h2 class="sec3_con_divota_divbolari_h2 text-[var(--color)] font-[500] text-[18px]">Consumer Payments</h2>
+                        </div>                    
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer mt-[103px] bg-[url('../img/Bitmap.png')] h-[100px]">
+        <div class="con container mx-auto">
+            <div class="footer_con_divota flex justify-between items-center">
+                <div class="footer_con_divota_divbollala p-[31px] flex items-center gap-[64px]">
+                    <img class="footer_con_divota_divbollala_img w-[135px] h-[38px]" src="./img/Group 23.png" alt="">
+                    <ul class="footer_con_divota_divbollala_ul flex items-center gap-[40px]">
+                        <li class="footer_con_divota_divbollala_ul_li"><a class="footer_con_divota_divbollala_ul_li_a text-[#fff] font-[500]" href="#">Pricing</a></li>
+                        <li class="footer_con_divota_divbollala_ul_li"><a class="footer_con_divota_divbollala_ul_li_a text-[#fff] font-[500]" href="#">About</a></li>
+                        <li class="footer_con_divota_divbollala_ul_li"><a class="footer_con_divota_divbollala_ul_li_a text-[#fff] font-[500]" href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer_con_divota_divbollala p-[31px] flex items-center gap-[24px]">
+                    <a class="footer_con_divota_divbollala_a" href=""><img class="footer_con_divota_divbollala_img" src="./img/Path.svg" alt=""></a>
+                    <a class="footer_con_divota_divbollala_a" href=""><img class="footer_con_divota_divbollala_img" src="./img/Path (1).svg" alt=""></a>
+                    <a class="footer_con_divota_divbollala_a" href=""><img class="footer_con_divota_divbollala_img" src="./img/Shape.svg" alt=""></a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+    
+    <style>
+        :root {
+          --color: #36536B;
+        }
+      </style>
+      
+</body>
+</html>
